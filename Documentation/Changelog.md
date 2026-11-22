@@ -130,3 +130,8 @@ Initial version:
 - Corrected Pitch of SW1 on mainboard to 1.27mm
 - Corrected Edge-Cuts outline of UI-Board to not collide with front case anymore
 - Cleaned up footprint library
+
+## Version 2.0.4 (PCBA optimization)
+
+- Functionally identical to v.2.0.3
+- Optimized 24 Pin FPC footprint for automated PCB assembly
